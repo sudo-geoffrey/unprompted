@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unprompted Support</title>
+<meta name="description" content="Help, contact and planet rules for Unprompted, the app that has you try things yourself before you ask AI.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="kicker">Support</p>
+    <h1>Unprompted</h1>
+    <p>Unprompted asks you to try things yourself before you ask AI. It's free, with no ads and no account.</p>
+  </div>
+</header>
+
+<nav aria-label="On this page">
+  <div class="wrap">
+    <ul>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#questions">Common questions</a></li>
+      <li><a href="#rules">Planet rules</a></li>
+      <li><a href="privacy/">Privacy policy</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Get in touch</h2>
+    <p>Found a bug, stuck on something, or want to report someone? Send an email and say which device you use (iPhone or Mac) and what happened.</p>
+    <a class="button" href="mailto:geoffreyfriberg@gmail.com?subject=Unprompted%20support">geoffreyfriberg@gmail.com</a>
+    <p class="small">In the app, you can also go to <span class="path">Settings &rsaquo; Contact support</span>.</p>
+  </section>
+
+  <section id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Common questions</h2>
+
+    <details>
+      <summary>The pause doesn't show up when I open my AI app</summary>
+      <div class="answer">
+        <p>Unprompted pauses you through a Shortcuts automation that you set up once. Apple only lets you create it yourself, so if it's missing or switched off, the pause won't appear.</p>
+        <ol>
+          <li>Open the <strong>Shortcuts</strong> app and tap <strong>Automation</strong>.</li>
+          <li>Look for an automation for your AI app with <strong>Is Opened</strong> checked.</li>
+          <li>Tap it and make sure <strong>Run Immediately</strong> is picked, not Run After Confirmation.</li>
+        </ol>
+        <p>If there's no automation, open Unprompted and set up the automatic pause again from the checklist on Home. It takes about two minutes.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>My apps are still locked after a no-AI session ended</summary>
+      <div class="answer">
+        <p>Open Unprompted once. It checks your sessions and schedules and lifts any lock that should already be over. If the locked screen says <strong>This lock is over</strong>, that's what it's asking you to do.</p>
+        <p>Sometimes iOS doesn't deliver the "session ended" signal on time, for example if your phone was off when the session finished. Unprompted also checks in the background, but iOS decides when that runs.</p>
+        <p>If your apps are still locked after opening Unprompted, go to <span class="path">Settings &rsaquo; Screen Time &rsaquo; Apps With Screen Time Access</span> and turn off Unprompted. This removes its locks. You can turn it back on from Unprompted later. Please also email us so we can fix the cause.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Why does it say "Not counting AI opens"?</summary>
+      <div class="answer">
+        <p>Unprompted can only count how often you open AI if the automatic pause is on. Until it is, your planet's leaderboard shows that your count isn't tracked, so friends know whose numbers are real. Set up the automatic pause (see the first question) and it starts counting.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do planets work?</summary>
+      <div class="answer">
+        <p>A planet is a small group with a weekly leaderboard. Make one in the <strong>Friends</strong> tab and send the link to people you know. Everyone gets an island that grows a tree each time they try something themselves first. Skipping a pause brings a rain cloud to your island for a day.</p>
+        <p>Anyone who has the link can join and see the planet, so only send it to people you trust.</p>
+        <p>To leave, open the planet and tap <strong>Leave this planet</strong>. Your island is removed for everyone.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I report or block someone?</summary>
+      <div class="answer">
+        <ul>
+          <li><strong>A person:</strong> on a planet, tap <strong>&bull;&bull;&bull;</strong> next to their name, then <strong>Report</strong> or <strong>Block</strong>.</li>
+          <li><strong>A competition challenge:</strong> tap <strong>&bull;&bull;&bull;</strong> next to the challenge.</li>
+          <li><strong>A planet's name:</strong> tap <strong>&bull;&bull;&bull;</strong> at the top right of the planet.</li>
+        </ul>
+        <p>When you block someone, their island, scores and challenges disappear from every planet you're on. They aren't told. To undo it, go to <span class="path">Settings &rsaquo; Blocked people</span>.</p>
+        <p>Reports come to us by email and through Unprompted's iCloud. We look at every report within 24 hours. If something breaks the <a href="#rules">planet rules</a>, we remove it, along with the person who posted it.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I use Unprompted on my Mac?</summary>
+      <div class="answer">
+        <p>Install the free Unprompted app for Mac. If your Mac uses the same Apple ID as your iPhone, your setup syncs by itself. If not, scan the code the Mac app shows with your iPhone, and Unprompted copies your setup over. The Mac app pauses AI apps, and AI websites in Safari, Chrome, Arc, Edge and Brave.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I delete my data?</summary>
+      <div class="answer">
+        <p>Go to <span class="path">Settings &rsaquo; Erase everything</span>. This erases your tries, notes, journal and settings on all your devices, and takes your island off every planet you joined. There's no account to close.</p>
+        <p>You can save a copy first with <strong>Export my data</strong>. Files you exported or shared yourself can't be erased by the app.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Does it cost anything?</summary>
+      <div class="answer">
+        <p>No. Unprompted is free, with no ads, no subscriptions and no in-app purchases.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">Planet rules</h2>
+    <div class="rules">
+      <p>Nicknames, planet names and competition challenges are seen by everyone on a planet. By joining or creating a planet, you agree not to post:</p>
+      <ul class="plain">
+        <li>anything hateful or offensive about a person or a group of people</li>
+        <li>bullying, threats or harassment</li>
+        <li>sexual content</li>
+        <li>spam, fake islands, or anything pretending to be someone else</li>
+        <li>anyone's private information, like a phone number or address</li>
+      </ul>
+      <p>We don't tolerate abuse. When something breaks these rules, we remove it and the person who posted it, usually within 24 hours of a report. Anyone can report or block from inside the app.</p>
+    </div>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">Privacy</h2>
+    <p>Unprompted has no accounts, ads, analytics or tracking. Your tries, notes and journal stay on your devices and in your own iCloud. Only what you choose to share on a planet, in a report or with your Mac leaves your devices.</p>
+    <p><a href="privacy/">Read the full privacy policy</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Unprompted for iPhone and Mac &middot; <a href="privacy/">Privacy policy</a> &middot; <a href="mailto:geoffreyfriberg@gmail.com">geoffreyfriberg@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
