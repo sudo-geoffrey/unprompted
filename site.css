@@ -65,12 +65,12 @@ section > *:not(.wp) { position: relative; z-index: 2; }
 
 /* How it works: the phone stays while the steps go by */
 .how { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; padding-top: 0; padding-bottom: 0; }
-.how .how-pin { position: sticky; top: 0; height: 100svh; display: grid; place-items: center; perspective: 1600px; }
-.phone-space { position: relative; transform-style: preserve-3d; }
-.phone { height: min(76svh, 780px); aspect-ratio: 660 / 1434; position: relative; border-radius: 13.5% / 6.2%; background: #000; padding: 10px; transform: rotateY(var(--ry, 14deg)) rotateX(var(--rx, 3deg)); box-shadow: 0 50px 90px -30px rgb(79 70 229 / .55), inset 0 0 0 2px #55555c; }
+.how .how-pin { position: sticky; top: 0; height: 100svh; display: grid; place-items: center; }
+.phone-space { position: relative; isolation: isolate; }
+.phone { height: min(76svh, 780px); aspect-ratio: 660 / 1434; position: relative; border-radius: 13.5% / 6.2%; background: #000; padding: 10px; transform: perspective(1600px) rotateY(var(--ry, 14deg)) rotateX(var(--rx, 3deg)); box-shadow: 0 50px 90px -30px rgb(79 70 229 / .55), inset 0 0 0 2px #55555c; }
 .phone img { position: absolute; inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); object-fit: cover; border-radius: 12.4% / 5.7%; opacity: 0; transition: opacity .35s; }
 .phone img:first-child, .phone img.on { opacity: 1; }
-.prop { position: absolute !important; width: 300px; height: 300px; right: -170px; bottom: 4%; }
+.prop { position: absolute !important; z-index: 1; pointer-events: none; width: 300px; height: 300px; right: -170px; bottom: 4%; }
 .steps { padding: 20svh 0 10svh; }
 .steps h2 { font-size: clamp(36px, 4.4vw, 66px); }
 .steps article { min-height: 76svh; display: flex; flex-direction: column; justify-content: center; gap: 18px; max-width: 560px; }
