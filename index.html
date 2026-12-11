@@ -3,147 +3,224 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unprompted Support</title>
-<meta name="description" content="Help, contact and planet rules for Unprompted, the app that has you try things yourself before you ask AI.">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://unprompted.geoffreyfriberg.com/">
+<title>Unprompted: think first, then ask AI</title>
+<meta name="description" content="Unprompted pauses you before you open AI, so the first idea is yours. Free for iPhone, iPad and Mac, with no ads and no account.">
+<meta name="theme-color" content="#4f46e5">
+<meta property="og:title" content="Unprompted: think first, then ask AI">
+<meta property="og:description" content="Pauses you before you open AI, so the first idea is yours. Free for iPhone, iPad and Mac.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://unprompted.geoffreyfriberg.com/img/share.png">
+<link rel="icon" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="js/site.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-  <div class="wrap">
-    <p class="kicker">Support</p>
-    <h1>Unprompted</h1>
-    <p>Unprompted asks you to try things yourself before you ask AI. It's free, with no ads and no account.</p>
-  </div>
+<!-- The amber line. js/site.js draws it through every .wp marker as you scroll. -->
+<svg id="line" aria-hidden="true"><path/></svg>
+
+<header class="top">
+  <a class="mark" href="./"><img src="img/icon-64.png" width="34" height="34" alt="">Unprompted</a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#planets">Planets</a>
+    <a href="#studies">Studies</a>
+    <a href="#compare">Compare</a>
+    <a class="pill" href="#download">Download</a>
+  </nav>
 </header>
 
-<nav aria-label="On this page">
-  <div class="wrap">
-    <ul>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#questions">Common questions</a></li>
-      <li><a href="#rules">Planet rules</a></li>
-      <li><a href="privacy/">Privacy policy</a></li>
-    </ul>
-  </div>
-</nav>
+<main id="main">
 
-<main class="wrap">
-
-  <section id="contact" class="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Get in touch</h2>
-    <p>Found a bug, stuck on something, or want to report someone? Send an email and say which device you use (iPhone or Mac) and what happened.</p>
-    <a class="button" href="mailto:geoffreyfriberg@gmail.com?subject=Unprompted%20support">geoffreyfriberg@gmail.com</a>
-    <p class="small">In the app, you can also go to <span class="path">Settings &rsaquo; Contact support</span>.</p>
-  </section>
-
-  <section id="questions" aria-labelledby="questions-title">
-    <h2 id="questions-title">Common questions</h2>
-
-    <details>
-      <summary>The pause doesn't show up when I open my AI app</summary>
-      <div class="answer">
-        <p>Unprompted pauses you through a Shortcuts automation that you set up once. Apple only lets you create it yourself, so if it's missing or switched off, the pause won't appear.</p>
-        <ol>
-          <li>Open the <strong>Shortcuts</strong> app and tap <strong>Automation</strong>.</li>
-          <li>Look for an automation for your AI app with <strong>Is Opened</strong> checked.</li>
-          <li>Tap it and make sure <strong>Run Immediately</strong> is picked, not Run After Confirmation.</li>
-        </ol>
-        <p>If there's no automation, open Unprompted and set up the automatic pause again from the checklist on Home. It takes about two minutes.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>My apps are still locked after a no-AI session ended</summary>
-      <div class="answer">
-        <p>Open Unprompted once. It checks your sessions and schedules and lifts any lock that should already be over. If the locked screen says <strong>This lock is over</strong>, that's what it's asking you to do.</p>
-        <p>Sometimes iOS doesn't deliver the "session ended" signal on time, for example if your phone was off when the session finished. Unprompted also checks in the background, but iOS decides when that runs.</p>
-        <p>If your apps are still locked after opening Unprompted, go to <span class="path">Settings &rsaquo; Screen Time &rsaquo; Apps With Screen Time Access</span> and turn off Unprompted. This removes its locks. You can turn it back on from Unprompted later. Please also email us so we can fix the cause.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>Why does it say "Not counting AI opens"?</summary>
-      <div class="answer">
-        <p>Unprompted can only count how often you open AI if the automatic pause is on. Until it is, your planet's leaderboard shows that your count isn't tracked, so friends know whose numbers are real. Set up the automatic pause (see the first question) and it starts counting.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>How do planets work?</summary>
-      <div class="answer">
-        <p>A planet is a small group with a weekly leaderboard. Make one in the <strong>Friends</strong> tab and send the link to people you know. Everyone gets an island that grows a tree each time they try something themselves first. Skipping a pause brings a rain cloud to your island for a day.</p>
-        <p>Anyone who has the link can join and see the planet, so only send it to people you trust.</p>
-        <p>To leave, open the planet and tap <strong>Leave this planet</strong>. Your island is removed for everyone.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>How do I report or block someone?</summary>
-      <div class="answer">
-        <ul>
-          <li><strong>A person:</strong> on a planet, tap <strong>&bull;&bull;&bull;</strong> next to their name, then <strong>Report</strong> or <strong>Block</strong>.</li>
-          <li><strong>A competition challenge:</strong> tap <strong>&bull;&bull;&bull;</strong> next to the challenge.</li>
-          <li><strong>A planet's name:</strong> tap <strong>&bull;&bull;&bull;</strong> at the top right of the planet.</li>
-        </ul>
-        <p>When you block someone, their island, scores and challenges disappear from every planet you're on. They aren't told. To undo it, go to <span class="path">Settings &rsaquo; Blocked people</span>.</p>
-        <p>Reports come to us by email and through Unprompted's iCloud. We look at every report within 24 hours. If something breaks the <a href="#rules">planet rules</a>, we remove it, along with the person who posted it.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>How do I use Unprompted on my Mac?</summary>
-      <div class="answer">
-        <p>Install the free Unprompted app for Mac. If your Mac uses the same Apple ID as your iPhone, your setup syncs by itself. If not, scan the code the Mac app shows with your iPhone, and Unprompted copies your setup over. The Mac app pauses AI apps, and AI websites in Safari, Chrome, Arc, Edge and Brave.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>How do I delete my data?</summary>
-      <div class="answer">
-        <p>Go to <span class="path">Settings &rsaquo; Erase everything</span>. This erases your tries, notes, journal and settings on all your devices, and takes your island off every planet you joined. There's no account to close.</p>
-        <p>You can save a copy first with <strong>Export my data</strong>. Files you exported or shared yourself can't be erased by the app.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>Does it cost anything?</summary>
-      <div class="answer">
-        <p>No. Unprompted is free, with no ads, no subscriptions and no in-app purchases.</p>
-      </div>
-    </details>
-  </section>
-
-  <section id="rules" aria-labelledby="rules-title">
-    <h2 id="rules-title">Planet rules</h2>
-    <div class="rules">
-      <p>Nicknames, planet names and competition challenges are seen by everyone on a planet. By joining or creating a planet, you agree not to post:</p>
-      <ul class="plain">
-        <li>anything hateful or offensive about a person or a group of people</li>
-        <li>bullying, threats or harassment</li>
-        <li>sexual content</li>
-        <li>spam, fake islands, or anything pretending to be someone else</li>
-        <li>anyone's private information, like a phone number or address</li>
-      </ul>
-      <p>We don't tolerate abuse. When something breaks these rules, we remove it and the person who posted it, usually within 24 hours of a report. Anyone can report or block from inside the app.</p>
+<section class="hero">
+  <div class="stage brain" data-stage="brain" role="img" aria-label="A 3D brain that fills with color as you type"></div>
+  <div class="hero-copy">
+    <h1>You go<br>first.</h1>
+    <p class="lede">Unprompted pauses you before you open AI, so the first idea is yours. Then it helps you ask better.</p>
+    <form class="try" id="try">
+      <label for="idea">Try it. Name one thing you'd make out of a paperclip.</label>
+      <div class="blank"><input id="idea" type="text" maxlength="80" autocomplete="off" placeholder="Messy is fine"><i aria-hidden="true"></i></div>
+      <p class="try-note" id="try-note" aria-live="polite">What you type stays on this page. Nothing is sent anywhere.</p>
+    </form>
+    <div class="actions">
+      <a class="button solid" href="#download">Get Unprompted</a>
+      <p>Free. No ads, no account.</p>
     </div>
-  </section>
+  </div>
+  <b class="wp r b"></b>
+</section>
 
-  <section id="privacy" aria-labelledby="privacy-title">
-    <h2 id="privacy-title">Privacy</h2>
-    <p>Unprompted has no accounts, ads, analytics or tracking. Your tries, notes and journal stay on your devices and in your own iCloud. Only what you choose to share on a planet, in a report or with your Mac leaves your devices.</p>
-    <p><a href="privacy/">Read the full privacy policy</a></p>
-  </section>
+<section class="how" id="how">
+  <div class="how-pin">
+    <div class="phone-space">
+      <div class="phone" id="how-phone">
+        <img src="img/pause.webp" width="660" height="1434" alt="The pause screen: What were you about to ask? with a choice of brainstorming, essay, problem solving or coding.">
+        <img src="img/first-try.webp" width="660" height="1434" alt="The first try screen: three blank lines for three rough ideas.">
+        <img src="img/coach.webp" width="660" height="1434" alt="The coach screen: your try, and a message for your AI that says build on my ideas before adding its own.">
+        <img src="img/session.webp" width="660" height="1434" alt="The custom no-AI session screen, set to 25 minutes.">
+      </div>
+      <div class="stage prop" data-stage="prop" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="steps">
+    <h2>A minute of your own thinking, right when you need it</h2>
+    <article data-step="0"><h3>You open ChatGPT. Unprompted steps in.</h3><p>Before the app opens, it asks what you were about to ask. Set it up once with Apple's Shortcuts and it works with the AI apps you pick.</p></article>
+    <article data-step="1"><h3>You write your own try.</h3><p>Three rough ideas, one opinion, or the spot where you got stuck. It's short, and nobody grades it.</p></article>
+    <article data-step="2"><h3>Your AI gets better instructions.</h3><p>Unprompted turns your try into a message that tells the AI to build on your ideas, or to find only your next step. Copy it and go.</p></article>
+    <article data-step="3"><h3>Or lock AI for a while.</h3><p>Start a no-AI session and the apps you chose are blocked with Apple's Screen Time until the timer ends. Put sessions on a schedule if you like.</p></article>
+  </div>
+  <b class="wp r t"></b><b class="wp r b"></b>
+</section>
 
+<section class="planets" id="planets">
+  <div class="stage planet" data-stage="planet" role="img" aria-label="A 3D planet with six islands, a moon, a satellite and a hot air balloon. Drag to spin it."></div>
+  <div class="planet-copy">
+    <h2>Bring your friends. Keep score.</h2>
+    <p class="lede">A planet is a small group with a weekly leaderboard. Everyone gets an island, and it grows a tree each time they think first. Skip a pause and a rain cloud sits over yours for a day.</p>
+    <p>Challenge the whole planet to a competition and choose how to win:</p>
+    <ul class="goals">
+      <li>Fewest AI uses</li>
+      <li>Best first-try rate</li>
+      <li>Most first tries</li>
+    </ul>
+    <p class="fine">Friends see your nickname, island and scores. They never see what you write.</p>
+  </div>
+  <b class="wp r t"></b><b class="wp r b"></b>
+</section>
+
+<section class="gym" id="gym">
+  <h2>The Thinking Gym</h2>
+  <p class="lede">Creative workouts of 2 to 5 minutes, with no AI and no right answers. Spin the shelf and pick one.</p>
+  <div class="stage shelf" data-stage="shelf" aria-hidden="true"></div>
+  <div class="gym-card">
+    <button type="button" id="gym-prev" aria-label="Previous workout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div aria-live="polite"><h3 id="gym-title">What else is a brick for?</h3><p id="gym-prompt">List as many uses for a brick as you can in two minutes. Building doesn't count.</p></div>
+    <button type="button" id="gym-next" aria-label="Next workout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <b class="wp l t"></b><b class="wp l b"></b>
+</section>
+
+<section class="shots" id="screenshots">
+  <h2>Have a look around</h2>
+  <div class="strip" tabindex="0" role="group" aria-label="Screenshots, scroll sideways">
+    <figure><img src="img/home.webp" width="660" height="1434" loading="lazy" alt="Home, with a brain partly filled in and 43 first tries."><figcaption>Every first try colors in more of your brain.</figcaption></figure>
+    <figure><img src="img/planet.webp" width="660" height="1434" loading="lazy" alt="A planet called Chem class with its weekly leaderboard."><figcaption>See who's winning this week.</figcaption></figure>
+    <figure><img src="img/gym.webp" width="660" height="1434" loading="lazy" alt="The Thinking Gym with the workout Make it worse first."><figcaption>A new workout whenever you want one.</figcaption></figure>
+    <figure><img src="img/exercise.webp" width="660" height="1434" loading="lazy" alt="A workout asking what else a brick is for."><figcaption>Write your answer, with hints if you're stuck.</figcaption></figure>
+    <figure><img src="img/stats.webp" width="660" height="1434" loading="lazy" alt="Statistics, with a page of hand-drawn marks, one for each first try."><figcaption>Each try adds one mark, and no two match.</figcaption></figure>
+    <figure><img src="img/friends.webp" width="660" height="1434" loading="lazy" alt="The Friends tab with a planet and its members."><figcaption>Make a planet and send the link.</figcaption></figure>
+  </div>
+  <b class="wp r t"></b><b class="wp r b"></b>
+</section>
+
+<section class="studies" id="studies">
+  <h2>What the studies found</h2>
+  <p class="lede">AI can help you learn. It depends on when you use it.</p>
+
+  <article class="study crutch">
+    <div class="study-copy">
+      <h3>Practice went up. The test went down.</h3>
+      <p>Nearly 1,000 high school students practiced math. With a plain AI chatbot, they did 48% better while practicing. When the AI was taken away for the exam, they did 17% worse than students who never had it.</p>
+      <p>A version built to give hints instead of answers mostly avoided the drop.</p>
+      <p class="source"><a href="https://doi.org/10.1073/pnas.2422633122">Bastani and others, PNAS, 2025</a>. One school in Turkey, using GPT-4.</p>
+    </div>
+    <figure class="chart" aria-labelledby="chart-cap">
+      <svg viewBox="0 -56 560 410" role="img" aria-label="Compared with students who had no AI: 48 percent better during practice, 17 percent worse on the exam.">
+        <line class="zero" x1="20" y1="236" x2="540" y2="236"/>
+        <text class="base" x="20" y="262">No AI</text>
+        <path class="drop" pathLength="1" d="M60 236C130 236 150 44 240 44S340 44 380 180S430 304 500 304"/>
+        <g class="up"><circle cx="240" cy="44" r="10"/><text class="num" x="240" y="-12" text-anchor="middle">48% better</text><text class="lab" x="240" y="14" text-anchor="middle">practice, with AI</text></g>
+        <g class="down"><circle cx="500" cy="304" r="10"/><text class="num" x="392" y="304" text-anchor="end">17% worse</text><text class="lab" x="392" y="328" text-anchor="end">exam, without it</text></g>
+      </svg>
+      <figcaption id="chart-cap">Scores compared with students who never had AI. The curve only joins the two results; nothing was measured in between.</figcaption>
+    </figure>
+  </article>
+
+  <article class="study same">
+    <figure class="ink" aria-hidden="true"><svg id="ink" viewBox="0 0 600 400"></svg></figure>
+    <div class="study-copy">
+      <h3>Better stories, but more alike</h3>
+      <p>Writers who got story ideas from AI wrote stories that readers rated higher. Put side by side, those stories were also more similar to each other than the ones people came up with alone.</p>
+      <p class="source"><a href="https://doi.org/10.1126/sciadv.adn5290">Doshi and Hauser, Science Advances, 2024</a>. The drawing is an illustration, not data.</p>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article class="study">
+      <h3>54 of every 100 US teens have used a chatbot for schoolwork</h3>
+      <div class="dots" id="dots" role="img" aria-label="54 of 100 dots are filled in"></div>
+      <p>About 1 in 10 said they do all or most of their schoolwork with a chatbot's help.</p>
+      <p class="source"><a href="https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/">Pew Research Center, February 2026</a>. Survey of 1,458 teens.</p>
+    </article>
+    <article class="study">
+      <h3>The more people trusted AI, the less they checked it</h3>
+      <p>319 people described 936 times they used AI at work. Those who were more confident in the AI reported less critical thinking. Those who were more confident in themselves reported more.</p>
+      <p class="source"><a href="https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/">Lee and others, Microsoft Research and Carnegie Mellon, CHI 2025</a>. People rated themselves, so this shows a link, not a cause.</p>
+    </article>
+  </div>
+  <p class="fine">None of these studies tested Unprompted. They're why we built it.</p>
+  <b class="wp r t"></b><b class="wp r b"></b>
+</section>
+
+<section class="compare" id="compare">
+  <h2>How it compares</h2>
+  <p class="lede">These are good apps for spending less time on your phone. Unprompted is for the moment before you ask AI.</p>
+  <div class="table" tabindex="0" role="group" aria-label="Comparison table, scroll sideways on small screens">
+  <table>
+    <thead><tr><td></td><th scope="col" class="us">Unprompted</th><th scope="col">Opal</th><th scope="col">one sec</th><th scope="col">ScreenZen</th><th scope="col">Freedom</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Asks for your own try before AI</th><td class="us yes">Yes</td><td class="no">Not listed</td><td class="no">Not listed</td><td class="no">Not listed</td><td class="no">Not listed</td></tr>
+      <tr><th scope="row">Writes a better prompt from your try</th><td class="us yes">Yes</td><td class="no">Not listed</td><td class="no">Not listed</td><td class="no">Not listed</td><td class="no">Not listed</td></tr>
+      <tr><th scope="row">Blocks apps on iPhone</th><td class="us yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes, strict blocking is in Pro</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Pauses you first</th><td class="us yes">Yes, with a question to answer</td><td>A waiting room before unblocking</td><td class="yes">Yes, with a breath or a task</td><td class="yes">Yes, with a delay</td><td class="no">Not listed</td></tr>
+      <tr><th scope="row">Friends and competitions</th><td class="us yes">Planets, leaderboards and competitions</td><td class="yes">Friend leaderboard</td><td class="no">Not listed</td><td>Share your streaks with close friends</td><td class="no">Not listed</td></tr>
+      <tr><th scope="row">Thinking exercises</th><td class="us yes">Creative workouts, estimates and more</td><td>Brain games in the waiting room</td><td>Small tasks, like a math problem</td><td>Breathing and journaling</td><td class="no">Not listed</td></tr>
+      <tr><th scope="row">Mac app</th><td class="us yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Android app</th><td class="us no">No</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><th scope="row">Price</th><td class="us yes">Free, all of it</td><td>Free version. Pro is $99.99 a year</td><td>Free for one app. Pro is $19.99 a year</td><td class="yes">Free, with optional tips</td><td>Free version. Premium is $39.99 a year</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="fine">Checked on December 10, 2026, using each app's own pages: <a href="https://opalapp.com/pricing">Opal</a>, <a href="https://tutorials.one-sec.app/whats-included-in-one-sec-pro">one sec</a>, <a href="https://screenzen.co">ScreenZen</a> and <a href="https://freedom.to/plans">Freedom</a>. US prices. "Not listed" means we didn't find it there. If something has changed, <a href="mailto:geoffreyfriberg@gmail.com?subject=Unprompted%20comparison">tell us</a> and we'll fix it.</p>
+  <b class="wp l t"></b><b class="wp l b"></b>
+</section>
+
+<section class="download" id="download">
+  <div class="stage pencil" data-stage="pencil" aria-hidden="true"><b class="wp tip"></b></div>
+  <div class="download-copy">
+    <h2>Go first today</h2>
+    <div class="gets">
+      <div>
+        <h3>iPhone and iPad</h3>
+        <!-- When the app is live, paste its App Store address into data-url. The button turns itself on. -->
+        <a class="button solid store" id="app-store" data-url="">Coming soon to the App Store</a>
+        <p>Needs iOS 18 or later.</p>
+      </div>
+      <div>
+        <h3>Mac</h3>
+        <a class="button outline" href="https://github.com/sudo-geoffrey/UnpromptedDownloads/releases/latest/download/UnpromptedMac.dmg">Download for Mac</a>
+        <p>Needs macOS 15 or later. Checked by Apple for malware. Your stats and planets live in the iPhone app.</p>
+      </div>
+    </div>
+  </div>
+  <b class="wp l t"></b><b class="wp under"></b>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>Unprompted for iPhone and Mac &middot; <a href="privacy/">Privacy policy</a> &middot; <a href="mailto:geoffreyfriberg@gmail.com">geoffreyfriberg@gmail.com</a></p>
-  </div>
+<footer id="contact">
+  <p>Made by two students who used to ask AI first.</p>
+  <ul>
+    <li><a href="support/">Support</a></li>
+    <li id="questions"><a href="support/#questions">Common questions</a></li>
+    <li id="rules"><a href="support/#rules">Planet rules</a></li>
+    <li id="privacy"><a href="privacy/">Privacy policy</a></li>
+    <li><a href="mailto:geoffreyfriberg@gmail.com?subject=Unprompted%20support">geoffreyfriberg@gmail.com</a></li>
+  </ul>
+  <p class="fine">The brain is adapted from <a href="https://3d.nih.gov/entries/20959?version=1">Brain-female v1.3 by the Human Reference Atlas</a>, under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. ChatGPT, Opal, one sec, ScreenZen and Freedom are trademarks of their owners, who aren't connected with Unprompted.</p>
 </footer>
-
 </body>
 </html>
