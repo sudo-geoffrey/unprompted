@@ -123,6 +123,7 @@ section > *:not(.wp) { position: relative; z-index: 2; }
 .ink svg { display: block; width: 100%; }
 .ink path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 100px); margin: clamp(80px, 9vw, 130px) 0 60px; }
+.pair:has(> :only-child) { grid-template-columns: minmax(0, 640px); }
 .dots { display: grid; grid-template-columns: repeat(20, 1fr); gap: 7px; max-width: 470px; margin: 8px 0; }
 .dots i { aspect-ratio: 1; border-radius: 50%; background: #d3d3e0; }
 .dots i.on { background: var(--indigo); }
