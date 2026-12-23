@@ -25,6 +25,7 @@
     <ul>
       <li><a href="../">Unprompted home</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a href="#support-unprompted">Support Unprompted</a></li>
       <li><a href="#questions">Common questions</a></li>
       <li><a href="#rules">Planet rules</a></li>
       <li><a href="../privacy/">Privacy policy</a></li>
@@ -39,6 +40,20 @@
     <p>Found a bug, stuck on something, or want to report someone? Send an email and say which device you use (iPhone or Mac) and what happened.</p>
     <a class="button" href="mailto:geoffreyfriberg@gmail.com?subject=Unprompted%20support">geoffreyfriberg@gmail.com</a>
     <p class="small">In the app, you can also go to <span class="path">Settings &rsaquo; Contact support</span>.</p>
+  </section>
+
+  <section id="support-unprompted" class="donate" aria-labelledby="donate-title">
+    <h2 id="donate-title">Support Unprompted</h2>
+    <p>I'm a high school student who built Unprompted because I believe creativity is worth protecting.</p>
+    <p>Keeping this app on the App Store costs me $99 every year. If Unprompted has helped you, consider supporting its development.</p>
+    <p><strong>Every contribution helps keep Unprompted free for everyone.</strong></p>
+    <div class="goal" id="goal" hidden>
+      <p class="goal-title" id="goal-title">App Store fee</p>
+      <progress id="goal-bar" max="99" value="0" aria-labelledby="goal-title" aria-describedby="goal-text"></progress>
+      <p class="small" id="goal-text"></p>
+    </div>
+    <a class="button" href="https://ko-fi.com/geoffreyfriberg" target="_blank" rel="noopener">Support on Ko-fi</a>
+    <p class="small">Contributions are optional and don't unlock anything. Everything in Unprompted stays free.</p>
   </section>
 
   <section id="questions" aria-labelledby="questions-title">
@@ -113,7 +128,7 @@
     <details>
       <summary>Does it cost anything?</summary>
       <div class="answer">
-        <p>No. Unprompted is free, with no ads, no subscriptions and no in-app purchases.</p>
+        <p>No. Unprompted is free, with no ads and no subscriptions. If you'd like to help pay its $99-a-year App Store fee, you can <a href="#support-unprompted">support it on Ko-fi</a>, but nothing is locked behind it.</p>
       </div>
     </details>
   </section>
@@ -146,6 +161,24 @@
     <p>Unprompted for iPhone and Mac &middot; <a href="../privacy/">Privacy policy</a> &middot; <a href="mailto:geoffreyfriberg@gmail.com">geoffreyfriberg@gmail.com</a></p>
   </div>
 </footer>
+
+<script>
+  // The same goal.json the app reads: this year's App Store fee and how much supporters have covered.
+  fetch('goal.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (g) {
+      if (!g || !(g.goal > 0) || !(g.raised >= 0)) return;
+      var usd = function (n) { return '$' + Math.round(n); };
+      document.getElementById('goal-title').textContent =
+        g.raised >= g.goal ? g.year + ' is covered. Thank you!' : 'App Store fee for ' + g.year;
+      var bar = document.getElementById('goal-bar');
+      bar.max = g.goal;
+      bar.value = Math.min(g.raised, g.goal);
+      document.getElementById('goal-text').textContent = usd(g.raised) + ' of ' + usd(g.goal) + ' covered';
+      document.getElementById('goal').hidden = false;
+    })
+    .catch(function () {});
+</script>
 
 </body>
 </html>
